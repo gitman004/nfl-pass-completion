@@ -1,0 +1,12 @@
+[project]
+name = "passprob"
+version = "0.1.0"
+description = "Pass completion probability from NFL player positions at the moment of the throw"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
